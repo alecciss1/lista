@@ -4,7 +4,7 @@
     "name": "Hajime no Ippo",
     "type": "series"
   },
-  "generatedAt": "2026-11-28T00:58:43.537Z",
+  "generatedAt": "2026-12-01T01:51:11.886Z",
   "scale": 1,
   "data": [
     {
@@ -454,6 +454,15 @@
       "promedio": 8.06,
       "votos": 5,
       "date": "2026-10-16T03:50:32.262Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
+      "id": "1795831789498",
+      "capitulo": "Capitulo 68",
+      "promedio": 8.04,
+      "votos": 11,
+      "date": "2026-11-28T02:09:49.498Z",
       "channel": "alecciss",
       "colId": "hajime-no-ippo"
     },
