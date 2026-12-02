@@ -4,7 +4,7 @@
     "name": "Hajime no Ippo",
     "type": "series"
   },
-  "generatedAt": "2026-12-01T01:51:11.886Z",
+  "generatedAt": "2026-12-02T01:04:43.979Z",
   "scale": 1,
   "data": [
     {
@@ -206,6 +206,15 @@
       "colId": "hajime-no-ippo"
     },
     {
+      "id": "1796093357125",
+      "capitulo": "Capitulo 70",
+      "promedio": 8.6,
+      "votos": 13,
+      "date": "2026-12-01T02:49:17.125Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
       "id": "1790646533657",
       "capitulo": "Capitulo 1",
       "promedio": 8.58,
@@ -283,6 +292,15 @@
       "promedio": 8.38,
       "votos": 16,
       "date": "2026-10-22T02:43:12.650Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
+      "id": "1796091723157",
+      "capitulo": "Capitulo 69",
+      "promedio": 8.37,
+      "votos": 13,
+      "date": "2026-12-01T02:22:03.157Z",
       "channel": "alecciss",
       "colId": "hajime-no-ippo"
     },
