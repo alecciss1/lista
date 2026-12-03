@@ -4,9 +4,27 @@
     "name": "Hajime no Ippo",
     "type": "series"
   },
-  "generatedAt": "2026-12-03T00:36:11.706Z",
+  "generatedAt": "2026-12-03T23:16:08.440Z",
   "scale": 1,
   "data": [
+    {
+      "id": "1796271272890",
+      "capitulo": "Capitulo 75",
+      "promedio": 9.97,
+      "votos": 19,
+      "date": "2026-12-03T04:14:32.890Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
+      "id": "1796269644936",
+      "capitulo": "Capitulo 74",
+      "promedio": 9.97,
+      "votos": 16,
+      "date": "2026-12-03T03:47:24.936Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
     {
       "id": "1795059724331",
       "capitulo": "Capitulo 60",
@@ -17,11 +35,29 @@
       "colId": "hajime-no-ippo"
     },
     {
+      "id": "1796268185816",
+      "capitulo": "Capitulo 73",
+      "promedio": 9.69,
+      "votos": 17,
+      "date": "2026-12-03T03:23:05.816Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
       "id": "1795659415175",
       "capitulo": "Capitulo 66",
       "promedio": 9.44,
       "votos": 11,
       "date": "2026-11-26T02:16:55.175Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
+      "id": "1796265151502",
+      "capitulo": "Capitulo 71",
+      "promedio": 9.41,
+      "votos": 14,
+      "date": "2026-12-03T02:32:31.502Z",
       "channel": "alecciss",
       "colId": "hajime-no-ippo"
     },
@@ -49,6 +85,15 @@
       "promedio": 9.33,
       "votos": 12,
       "date": "2026-10-27T03:44:56.394Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
+      "id": "1796266665377",
+      "capitulo": "Capitulo 72",
+      "promedio": 9.25,
+      "votos": 15,
+      "date": "2026-12-03T02:57:45.377Z",
       "channel": "alecciss",
       "colId": "hajime-no-ippo"
     },
