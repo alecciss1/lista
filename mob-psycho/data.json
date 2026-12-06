@@ -4,7 +4,7 @@
     "name": "Mob Psycho",
     "type": "series"
   },
-  "generatedAt": "2026-12-03T23:16:08.446Z",
+  "generatedAt": "2026-12-06T01:19:38.941Z",
   "scale": 1,
   "data": [
     {
@@ -13,6 +13,24 @@
       "promedio": 9.97,
       "votos": 21,
       "date": "2026-11-04T01:37:00.961Z",
+      "channel": "alecciss",
+      "colId": "mob-psycho"
+    },
+    {
+      "id": "1796344359648",
+      "capitulo": "Temp 3 Capitulo 12",
+      "promedio": 9.93,
+      "votos": 11,
+      "date": "2026-12-04T00:32:39.648Z",
+      "channel": "alecciss",
+      "colId": "mob-psycho"
+    },
+    {
+      "id": "1796342698738",
+      "capitulo": "Temp 3 Capitulo 11",
+      "promedio": 9.91,
+      "votos": 10,
+      "date": "2026-12-04T00:04:58.738Z",
       "channel": "alecciss",
       "colId": "mob-psycho"
     },

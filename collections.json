@@ -87,8 +87,8 @@
     "id": "peliculas",
     "name": "Peliculas",
     "type": "series",
-    "count": 69,
-    "avg": 9.766000000000002
+    "count": 70,
+    "avg": 9.785
   },
   {
     "id": "my-hero-academia",
@@ -220,7 +220,7 @@
     "id": "mob-psycho",
     "name": "Mob Psycho",
     "type": "series",
-    "count": 37,
-    "avg": 9.508000000000001
+    "count": 39,
+    "avg": 9.654999999999998
   }
 ]

@@ -4,7 +4,7 @@
     "name": "Peliculas",
     "type": "series"
   },
-  "generatedAt": "2026-12-03T23:16:08.375Z",
+  "generatedAt": "2026-12-06T01:19:38.891Z",
   "scale": 1,
   "data": [
     {
@@ -76,6 +76,15 @@
       "promedio": 9.64,
       "votos": 14,
       "date": "2025-11-27T04:41:25.017Z",
+      "channel": "alecciss",
+      "colId": "peliculas"
+    },
+    {
+      "id": "1796351298987",
+      "capitulo": "Deadpool",
+      "promedio": 9.58,
+      "votos": 18,
+      "date": "2026-12-04T02:28:18.987Z",
       "channel": "alecciss",
       "colId": "peliculas"
     },
