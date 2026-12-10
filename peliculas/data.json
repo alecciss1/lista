@@ -4,7 +4,7 @@
     "name": "Peliculas",
     "type": "series"
   },
-  "generatedAt": "2026-12-09T00:26:45.523Z",
+  "generatedAt": "2026-12-10T01:14:00.543Z",
   "scale": 1,
   "data": [
     {
@@ -382,6 +382,15 @@
       "promedio": 8.12,
       "votos": 6,
       "date": "2026-08-28T03:09:25.996Z",
+      "channel": "alecciss",
+      "colId": "peliculas"
+    },
+    {
+      "id": "1796784935073",
+      "capitulo": "Rocky 5",
+      "promedio": 8.09,
+      "votos": 8,
+      "date": "2026-12-09T02:55:35.073Z",
       "channel": "alecciss",
       "colId": "peliculas"
     },

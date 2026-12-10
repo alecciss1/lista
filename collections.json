@@ -87,7 +87,7 @@
     "id": "peliculas",
     "name": "Peliculas",
     "type": "series",
-    "count": 70,
+    "count": 71,
     "avg": 9.785
   },
   {
@@ -222,5 +222,12 @@
     "type": "series",
     "count": 39,
     "avg": 9.654999999999998
+  },
+  {
+    "id": "cyberpunk",
+    "name": "CyberPunk",
+    "type": "series",
+    "count": 2,
+    "avg": 8.875
   }
 ]

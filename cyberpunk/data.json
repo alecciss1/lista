@@ -1,0 +1,29 @@
+{
+  "collection": {
+    "id": "cyberpunk",
+    "name": "CyberPunk",
+    "type": "series"
+  },
+  "generatedAt": "2026-12-10T01:14:00.620Z",
+  "scale": 1,
+  "data": [
+    {
+      "id": "1796778121097",
+      "capitulo": "Capitulo 2",
+      "promedio": 9.06,
+      "votos": 9,
+      "date": "2026-12-09T01:02:01.097Z",
+      "channel": "alecciss",
+      "colId": "cyberpunk"
+    },
+    {
+      "id": "1796776343418",
+      "capitulo": "Capitulo 1",
+      "promedio": 8.69,
+      "votos": 11,
+      "date": "2026-12-09T00:32:23.418Z",
+      "channel": "alecciss",
+      "colId": "cyberpunk"
+    }
+  ]
+}
