@@ -4,9 +4,27 @@
     "name": "CyberPunk",
     "type": "series"
   },
-  "generatedAt": "2026-12-11T00:21:44.112Z",
+  "generatedAt": "2026-12-14T01:35:49.953Z",
   "scale": 1,
   "data": [
+    {
+      "id": "1796956562468",
+      "capitulo": "Capitulo 6",
+      "promedio": 9.78,
+      "votos": 8,
+      "date": "2026-12-11T02:36:02.468Z",
+      "channel": "alecciss",
+      "colId": "cyberpunk"
+    },
+    {
+      "id": "1796953151442",
+      "capitulo": "Capitulo 4",
+      "promedio": 9.07,
+      "votos": 9,
+      "date": "2026-12-11T01:39:11.442Z",
+      "channel": "alecciss",
+      "colId": "cyberpunk"
+    },
     {
       "id": "1796778121097",
       "capitulo": "Capitulo 2",
@@ -22,6 +40,24 @@
       "promedio": 8.69,
       "votos": 11,
       "date": "2026-12-09T00:32:23.418Z",
+      "channel": "alecciss",
+      "colId": "cyberpunk"
+    },
+    {
+      "id": "1796954760981",
+      "capitulo": "Capitulo 5",
+      "promedio": 8.21,
+      "votos": 10,
+      "date": "2026-12-11T02:06:00.981Z",
+      "channel": "alecciss",
+      "colId": "cyberpunk"
+    },
+    {
+      "id": "1796951338831",
+      "capitulo": "Capitulo 3",
+      "promedio": 7.78,
+      "votos": 8,
+      "date": "2026-12-11T01:08:58.831Z",
       "channel": "alecciss",
       "colId": "cyberpunk"
     }
