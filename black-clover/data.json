@@ -4,7 +4,7 @@
     "name": "Black Clover",
     "type": "series"
   },
-  "generatedAt": "2026-12-14T01:35:49.845Z",
+  "generatedAt": "2026-12-15T00:57:01.014Z",
   "scale": 1,
   "data": [
     {
@@ -617,6 +617,15 @@
       "votos": 24,
       "date": "2025-09-30T02:05:41.794Z",
       "channel": "alecciss"
+    },
+    {
+      "id": "1797214148495",
+      "capitulo": "Capitulo 181",
+      "promedio": 8.44,
+      "votos": 11,
+      "date": "2026-12-14T02:09:08.495Z",
+      "channel": "alecciss",
+      "colId": "black-clover"
     },
     {
       "id": "1758855062796",
