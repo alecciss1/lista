@@ -4,7 +4,7 @@
     "name": "CyberPunk",
     "type": "series"
   },
-  "generatedAt": "2026-12-16T00:54:50.089Z",
+  "generatedAt": "2026-12-17T01:03:15.977Z",
   "scale": 1,
   "data": [
     {
@@ -58,6 +58,15 @@
       "promedio": 7.78,
       "votos": 8,
       "date": "2026-12-11T01:08:58.831Z",
+      "channel": "alecciss",
+      "colId": "cyberpunk"
+    },
+    {
+      "id": "1797385597091",
+      "capitulo": "Capitulo 7",
+      "promedio": 7.34,
+      "votos": 7,
+      "date": "2026-12-16T01:46:37.091Z",
       "channel": "alecciss",
       "colId": "cyberpunk"
     }
