@@ -4,7 +4,7 @@
     "name": "Hajime no Ippo",
     "type": "series"
   },
-  "generatedAt": "2026-12-22T01:01:28.476Z",
+  "generatedAt": "2026-12-26T01:01:23.032Z",
   "scale": 1,
   "data": [
     {
@@ -94,6 +94,15 @@
       "promedio": 9.4,
       "votos": 9,
       "date": "2026-11-14T01:47:22.820Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
+      "id": "1797904469940",
+      "capitulo": "Temp 2 Capitulo 12",
+      "promedio": 9.39,
+      "votos": 10,
+      "date": "2026-12-22T01:54:29.940Z",
       "channel": "alecciss",
       "colId": "hajime-no-ippo"
     },
@@ -602,6 +611,15 @@
       "colId": "hajime-no-ippo"
     },
     {
+      "id": "1797905966738",
+      "capitulo": "Temp 2 Capitulo 14",
+      "promedio": 8.1,
+      "votos": 10,
+      "date": "2026-12-22T02:19:26.738Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
       "id": "1792201416095",
       "capitulo": "Capitulo 21",
       "promedio": 8.1,
@@ -796,6 +814,15 @@
       "promedio": 7,
       "votos": 14,
       "date": "2026-11-21T01:04:04.300Z",
+      "channel": "alecciss",
+      "colId": "hajime-no-ippo"
+    },
+    {
+      "id": "1797904315046",
+      "capitulo": "Capitulo",
+      "promedio": 0,
+      "votos": 0,
+      "date": "2026-12-22T01:51:55.046Z",
       "channel": "alecciss",
       "colId": "hajime-no-ippo"
     }
