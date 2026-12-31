@@ -229,5 +229,12 @@
     "type": "series",
     "count": 9,
     "avg": 8.682222222222222
+  },
+  {
+    "id": "harry-potter-serie",
+    "name": "Harry Potter Serie",
+    "type": "series",
+    "count": 2,
+    "avg": 8.69
   }
 ]

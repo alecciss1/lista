@@ -1,0 +1,29 @@
+{
+  "collection": {
+    "id": "harry-potter-serie",
+    "name": "Harry Potter Serie",
+    "type": "series"
+  },
+  "generatedAt": "2026-12-31T01:56:18.717Z",
+  "scale": 1,
+  "data": [
+    {
+      "id": "1798252353302",
+      "capitulo": "Temp 1 Capitulo 1",
+      "promedio": 9.29,
+      "votos": 11,
+      "date": "2026-12-26T02:32:33.302Z",
+      "channel": "alecciss",
+      "colId": "harry-potter-serie"
+    },
+    {
+      "id": "1798256676253",
+      "capitulo": "Temp 1 Capitulo 2",
+      "promedio": 8.09,
+      "votos": 11,
+      "date": "2026-12-26T03:44:36.253Z",
+      "channel": "alecciss",
+      "colId": "harry-potter-serie"
+    }
+  ]
+}
